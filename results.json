@@ -1,0 +1,3355 @@
+{
+  "n_interviews": 187098,
+  "n_countries": 154,
+  "top_countries": [
+    [
+      "US",
+      32003
+    ],
+    [
+      "JP",
+      12883
+    ],
+    [
+      "BR",
+      12411
+    ],
+    [
+      "IN",
+      11992
+    ],
+    [
+      "DE",
+      8948
+    ],
+    [
+      "FR",
+      7739
+    ],
+    [
+      "KR",
+      6248
+    ],
+    [
+      "IT",
+      5837
+    ],
+    [
+      "MX",
+      5590
+    ],
+    [
+      "GB",
+      4987
+    ],
+    [
+      "AR",
+      4271
+    ],
+    [
+      "CA",
+      4156
+    ],
+    [
+      "ES",
+      4084
+    ],
+    [
+      "CO",
+      3772
+    ],
+    [
+      "NG",
+      3382
+    ]
+  ],
+  "languages": [
+    [
+      "en",
+      93372
+    ],
+    [
+      "es",
+      23744
+    ],
+    [
+      "pt",
+      12765
+    ],
+    [
+      "ja",
+      11787
+    ],
+    [
+      "fr",
+      11561
+    ],
+    [
+      "de",
+      7024
+    ],
+    [
+      "ko",
+      6308
+    ],
+    [
+      "it",
+      5276
+    ],
+    [
+      "ru",
+      3345
+    ],
+    [
+      "zh",
+      2426
+    ]
+  ],
+  "question_denominators": {
+    "The last thing they used AI for": 186171,
+    "Their most memorable moment with AI": 179994,
+    "A time AI made something better": 184911,
+    "A time AI made something worse": 150610,
+    "What they won't use AI for, or are uneasy about": 133496,
+    "What they wouldn't want AI to change": 144675,
+    "What they'd want Anthropic to do": 165525,
+    "What they'd like AI to help change": 173359,
+    "Anything else they wanted to share": 143361
+  },
+  "overlaps": {
+    "safety_or_access": 109740,
+    "private_or_act_alone": 59774,
+    "safety_and_access": 7688,
+    "private_and_act_alone": 7017,
+    "missing_country": 7
+  },
+  "tags": [
+    {
+      "question": "Their most memorable moment with AI",
+      "category": "What the moment was about",
+      "tag": "Software and automation",
+      "interviews": 77423,
+      "share_of_all": 0.4138
+    },
+    {
+      "question": "The last thing they used AI for",
+      "category": "What they used AI for",
+      "tag": "Software and automation",
+      "interviews": 69616,
+      "share_of_all": 0.3721
+    },
+    {
+      "question": "Their most memorable moment with AI",
+      "category": "What the moment was about",
+      "tag": "Software and automation > Software development",
+      "interviews": 67652,
+      "share_of_all": 0.3616
+    },
+    {
+      "question": "What they'd want Anthropic to do",
+      "category": "What they want from Anthropic",
+      "tag": "Develop AI more safely",
+      "interviews": 65992,
+      "share_of_all": 0.3527
+    },
+    {
+      "question": "The last thing they used AI for",
+      "category": "What they used AI for",
+      "tag": "Software and automation > Software development",
+      "interviews": 63535,
+      "share_of_all": 0.3396
+    },
+    {
+      "question": "A time AI made something better",
+      "category": "What the better time was about",
+      "tag": "Software and automation",
+      "interviews": 63535,
+      "share_of_all": 0.3396
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What the worse time was about",
+      "tag": "Society and AI",
+      "interviews": 59925,
+      "share_of_all": 0.3203
+    },
+    {
+      "question": "What they'd like AI to help change",
+      "category": "The part of life they'd like changed",
+      "tag": "Education and learning",
+      "interviews": 58634,
+      "share_of_all": 0.3134
+    },
+    {
+      "question": "What they'd like AI to help change",
+      "category": "The part of life they'd like changed",
+      "tag": "Work and the economy",
+      "interviews": 57690,
+      "share_of_all": 0.3083
+    },
+    {
+      "question": "What they'd like AI to help change",
+      "category": "The part of life they'd like changed",
+      "tag": "Government and politics",
+      "interviews": 57044,
+      "share_of_all": 0.3049
+    },
+    {
+      "question": "A time AI made something better",
+      "category": "What the better time was about",
+      "tag": "Learning and research",
+      "interviews": 55438,
+      "share_of_all": 0.2963
+    },
+    {
+      "question": "A time AI made something better",
+      "category": "What the better time was about",
+      "tag": "Software and automation > Software development",
+      "interviews": 54643,
+      "share_of_all": 0.2921
+    },
+    {
+      "question": "The last thing they used AI for",
+      "category": "What they used AI for",
+      "tag": "Learning and research",
+      "interviews": 52472,
+      "share_of_all": 0.2805
+    },
+    {
+      "question": "Anything else they wanted to share",
+      "category": "What they added",
+      "tag": "Harms and safeguards",
+      "interviews": 51577,
+      "share_of_all": 0.2757
+    },
+    {
+      "question": "What they'd want Anthropic to do",
+      "category": "What they want from Anthropic",
+      "tag": "Improve access to it",
+      "interviews": 51436,
+      "share_of_all": 0.2749
+    },
+    {
+      "question": "Their most memorable moment with AI",
+      "category": "What the moment was about",
+      "tag": "Learning and research",
+      "interviews": 51399,
+      "share_of_all": 0.2747
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What the worse time was about",
+      "tag": "Society and AI > Wider effects",
+      "interviews": 49360,
+      "share_of_all": 0.2638
+    },
+    {
+      "question": "What they wouldn't want AI to change",
+      "category": "What they'd keep as it is",
+      "tag": "Other",
+      "interviews": 48828,
+      "share_of_all": 0.261
+    },
+    {
+      "question": "What they wouldn't want AI to change",
+      "category": "What they'd keep as it is",
+      "tag": "Other > Other",
+      "interviews": 48828,
+      "share_of_all": 0.261
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What went wrong",
+      "tag": "Poor or broken work",
+      "interviews": 48364,
+      "share_of_all": 0.2585
+    },
+    {
+      "question": "What they'd like AI to help change",
+      "category": "The part of life they'd like changed",
+      "tag": "Education and learning > Schools and education",
+      "interviews": 47564,
+      "share_of_all": 0.2542
+    },
+    {
+      "question": "A time AI made something better",
+      "category": "What the better time was about",
+      "tag": "Documents and writing",
+      "interviews": 46410,
+      "share_of_all": 0.2481
+    },
+    {
+      "question": "Anything else they wanted to share",
+      "category": "What they added",
+      "tag": "Direction and impact of AI",
+      "interviews": 46201,
+      "share_of_all": 0.2469
+    },
+    {
+      "question": "What they'd want Anthropic to do",
+      "category": "What they want from Anthropic",
+      "tag": "Help people and society",
+      "interviews": 43365,
+      "share_of_all": 0.2318
+    },
+    {
+      "question": "What they'd like AI to help change",
+      "category": "The part of life they'd like changed",
+      "tag": "Health care",
+      "interviews": 42524,
+      "share_of_all": 0.2273
+    },
+    {
+      "question": "What they'd like AI to help change",
+      "category": "The part of life they'd like changed",
+      "tag": "Health care > Health care",
+      "interviews": 42524,
+      "share_of_all": 0.2273
+    },
+    {
+      "question": "What they'd like AI to help change",
+      "category": "The part of life they'd like changed",
+      "tag": "Science and technology",
+      "interviews": 42370,
+      "share_of_all": 0.2265
+    },
+    {
+      "question": "Anything else they wanted to share",
+      "category": "What they added",
+      "tag": "AI's place in society",
+      "interviews": 42267,
+      "share_of_all": 0.2259
+    },
+    {
+      "question": "What they'd like AI to help change",
+      "category": "The kind of change they want",
+      "tag": "More AI in society",
+      "interviews": 41296,
+      "share_of_all": 0.2207
+    },
+    {
+      "question": "The last thing they used AI for",
+      "category": "What they used AI for",
+      "tag": "Documents and writing",
+      "interviews": 40345,
+      "share_of_all": 0.2156
+    },
+    {
+      "question": "Anything else they wanted to share",
+      "category": "What they added",
+      "tag": "Human skills and thinking",
+      "interviews": 38964,
+      "share_of_all": 0.2083
+    },
+    {
+      "question": "What they'd like AI to help change",
+      "category": "The kind of change they want",
+      "tag": "AI under human control",
+      "interviews": 38129,
+      "share_of_all": 0.2038
+    },
+    {
+      "question": "What they won't use AI for, or are uneasy about",
+      "category": "What they hold back from AI or feel uneasy about",
+      "tag": "Sharing private and sensitive data",
+      "interviews": 37792,
+      "share_of_all": 0.202
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What went wrong",
+      "tag": "Not following the request",
+      "interviews": 37272,
+      "share_of_all": 0.1992
+    },
+    {
+      "question": "Anything else they wanted to share",
+      "category": "What they added",
+      "tag": "Harms and safeguards > Safety and ethics",
+      "interviews": 36728,
+      "share_of_all": 0.1963
+    },
+    {
+      "question": "What they'd like AI to help change",
+      "category": "The kind of change they want",
+      "tag": "More AI in society > Wider use of AI",
+      "interviews": 36417,
+      "share_of_all": 0.1946
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What the worse time was about",
+      "tag": "Software and automation",
+      "interviews": 35399,
+      "share_of_all": 0.1892
+    },
+    {
+      "question": "Anything else they wanted to share",
+      "category": "What they added",
+      "tag": "Direction and impact of AI > AI's future",
+      "interviews": 34722,
+      "share_of_all": 0.1856
+    },
+    {
+      "question": "Their most memorable moment with AI",
+      "category": "What the moment was about",
+      "tag": "Documents and writing",
+      "interviews": 33495,
+      "share_of_all": 0.179
+    },
+    {
+      "question": "What they'd like AI to help change",
+      "category": "The kind of change they want",
+      "tag": "AI under human control > AI kept in a supporting role",
+      "interviews": 33288,
+      "share_of_all": 0.1779
+    },
+    {
+      "question": "What they'd like AI to help change",
+      "category": "The kind of change they want",
+      "tag": "Better health and science",
+      "interviews": 33065,
+      "share_of_all": 0.1767
+    },
+    {
+      "question": "What they wouldn't want AI to change",
+      "category": "Why they'd keep it",
+      "tag": "Human connection",
+      "interviews": 32459,
+      "share_of_all": 0.1735
+    },
+    {
+      "question": "What they wouldn't want AI to change",
+      "category": "Why they'd keep it",
+      "tag": "Human connection > Human connection",
+      "interviews": 32459,
+      "share_of_all": 0.1735
+    },
+    {
+      "question": "Anything else they wanted to share",
+      "category": "What they added",
+      "tag": "Human skills and thinking > AI as helper or replacement",
+      "interviews": 32185,
+      "share_of_all": 0.172
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What the worse time was about",
+      "tag": "Software and automation > Software development",
+      "interviews": 32117,
+      "share_of_all": 0.1717
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What went wrong",
+      "tag": "False information",
+      "interviews": 31473,
+      "share_of_all": 0.1682
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What went wrong",
+      "tag": "False information > False information",
+      "interviews": 31473,
+      "share_of_all": 0.1682
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What went wrong",
+      "tag": "Lost time and access",
+      "interviews": 31440,
+      "share_of_all": 0.168
+    },
+    {
+      "question": "What they wouldn't want AI to change",
+      "category": "What they'd keep as it is",
+      "tag": "Arts, culture and media",
+      "interviews": 31134,
+      "share_of_all": 0.1664
+    },
+    {
+      "question": "What they'd like AI to help change",
+      "category": "The kind of change they want",
+      "tag": "Less drudgery",
+      "interviews": 31014,
+      "share_of_all": 0.1658
+    },
+    {
+      "question": "What they'd like AI to help change",
+      "category": "The kind of change they want",
+      "tag": "Better learning",
+      "interviews": 30631,
+      "share_of_all": 0.1637
+    },
+    {
+      "question": "A time AI made something better",
+      "category": "What the better time was about",
+      "tag": "Home and daily life",
+      "interviews": 30390,
+      "share_of_all": 0.1624
+    },
+    {
+      "question": "What they'd like AI to help change",
+      "category": "The kind of change they want",
+      "tag": "Other",
+      "interviews": 29950,
+      "share_of_all": 0.1601
+    },
+    {
+      "question": "What they'd like AI to help change",
+      "category": "The kind of change they want",
+      "tag": "Other > Other",
+      "interviews": 29950,
+      "share_of_all": 0.1601
+    },
+    {
+      "question": "What they won't use AI for, or are uneasy about",
+      "category": "What they hold back from AI or feel uneasy about",
+      "tag": "Sharing private and sensitive data > Personal details",
+      "interviews": 29468,
+      "share_of_all": 0.1575
+    },
+    {
+      "question": "What they won't use AI for, or are uneasy about",
+      "category": "What they hold back from AI or feel uneasy about",
+      "tag": "Letting AI decide or act alone",
+      "interviews": 28999,
+      "share_of_all": 0.155
+    },
+    {
+      "question": "What they'd like AI to help change",
+      "category": "The part of life they'd like changed",
+      "tag": "Government and politics > Politics and policymaking",
+      "interviews": 28963,
+      "share_of_all": 0.1548
+    },
+    {
+      "question": "A time AI made something better",
+      "category": "What the better time was about",
+      "tag": "Documents and writing > Office documents",
+      "interviews": 28811,
+      "share_of_all": 0.154
+    },
+    {
+      "question": "What they wouldn't want AI to change",
+      "category": "Why they'd keep it",
+      "tag": "Human control",
+      "interviews": 28699,
+      "share_of_all": 0.1534
+    },
+    {
+      "question": "What they wouldn't want AI to change",
+      "category": "Why they'd keep it",
+      "tag": "Human control > Human control",
+      "interviews": 28699,
+      "share_of_all": 0.1534
+    },
+    {
+      "question": "What they'd want Anthropic to do",
+      "category": "What they want from Anthropic",
+      "tag": "Improve access to it > Add product features",
+      "interviews": 28513,
+      "share_of_all": 0.1524
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What went wrong",
+      "tag": "Poor or broken work > Broken or failed results",
+      "interviews": 28153,
+      "share_of_all": 0.1505
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What went wrong",
+      "tag": "Harm to thinking and wellbeing",
+      "interviews": 27882,
+      "share_of_all": 0.149
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What the worse time was about",
+      "tag": "Learning and research",
+      "interviews": 27490,
+      "share_of_all": 0.1469
+    },
+    {
+      "question": "What they wouldn't want AI to change",
+      "category": "What they'd keep as it is",
+      "tag": "Relationships",
+      "interviews": 27459,
+      "share_of_all": 0.1468
+    },
+    {
+      "question": "A time AI made something better",
+      "category": "What the better time was about",
+      "tag": "Business and careers",
+      "interviews": 27434,
+      "share_of_all": 0.1466
+    },
+    {
+      "question": "What they'd like AI to help change",
+      "category": "The kind of change they want",
+      "tag": "Fairer opportunity",
+      "interviews": 27359,
+      "share_of_all": 0.1462
+    },
+    {
+      "question": "A time AI made something better",
+      "category": "What the better time was about",
+      "tag": "Wellbeing and relationships",
+      "interviews": 26650,
+      "share_of_all": 0.1424
+    },
+    {
+      "question": "Anything else they wanted to share",
+      "category": "What they added",
+      "tag": "Business and governance",
+      "interviews": 26338,
+      "share_of_all": 0.1408
+    },
+    {
+      "question": "What they'd like AI to help change",
+      "category": "The part of life they'd like changed",
+      "tag": "Government and politics > Government bureaucracy",
+      "interviews": 25503,
+      "share_of_all": 0.1363
+    },
+    {
+      "question": "The last thing they used AI for",
+      "category": "What they used AI for",
+      "tag": "Business and careers",
+      "interviews": 25275,
+      "share_of_all": 0.1351
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What went wrong",
+      "tag": "Lost time and access > Wasted time on retries",
+      "interviews": 25242,
+      "share_of_all": 0.1349
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What went wrong",
+      "tag": "Harm to others",
+      "interviews": 25164,
+      "share_of_all": 0.1345
+    },
+    {
+      "question": "Their most memorable moment with AI",
+      "category": "What the moment was about",
+      "tag": "Society and AI",
+      "interviews": 25086,
+      "share_of_all": 0.1341
+    },
+    {
+      "question": "What they'd like AI to help change",
+      "category": "The kind of change they want",
+      "tag": "Better-informed decisions",
+      "interviews": 24378,
+      "share_of_all": 0.1303
+    },
+    {
+      "question": "What they wouldn't want AI to change",
+      "category": "What they'd keep as it is",
+      "tag": "Work and the economy",
+      "interviews": 24360,
+      "share_of_all": 0.1302
+    },
+    {
+      "question": "What they'd want Anthropic to do",
+      "category": "What they want from Anthropic",
+      "tag": "Develop AI more safely > Slow down for safety",
+      "interviews": 24256,
+      "share_of_all": 0.1296
+    },
+    {
+      "question": "What they wouldn't want AI to change",
+      "category": "Why they'd keep it",
+      "tag": "Authenticity",
+      "interviews": 23912,
+      "share_of_all": 0.1278
+    },
+    {
+      "question": "What they wouldn't want AI to change",
+      "category": "Why they'd keep it",
+      "tag": "Authenticity > Authenticity",
+      "interviews": 23912,
+      "share_of_all": 0.1278
+    },
+    {
+      "question": "What they wouldn't want AI to change",
+      "category": "What they'd keep as it is",
+      "tag": "Relationships > Friendships and social life",
+      "interviews": 23810,
+      "share_of_all": 0.1273
+    },
+    {
+      "question": "What they'd like AI to help change",
+      "category": "The kind of change they want",
+      "tag": "Smoother services",
+      "interviews": 23690,
+      "share_of_all": 0.1266
+    },
+    {
+      "question": "The last thing they used AI for",
+      "category": "What they used AI for",
+      "tag": "Learning and research > Learning about a topic",
+      "interviews": 23459,
+      "share_of_all": 0.1254
+    },
+    {
+      "question": "A time AI made something better",
+      "category": "What the better time was about",
+      "tag": "Learning and research > Learning about a topic",
+      "interviews": 23347,
+      "share_of_all": 0.1248
+    },
+    {
+      "question": "Their most memorable moment with AI",
+      "category": "What the moment was about",
+      "tag": "Business and careers",
+      "interviews": 23273,
+      "share_of_all": 0.1244
+    },
+    {
+      "question": "What they won't use AI for, or are uneasy about",
+      "category": "What they hold back from AI or feel uneasy about",
+      "tag": "Personal and inner life",
+      "interviews": 23150,
+      "share_of_all": 0.1237
+    },
+    {
+      "question": "The last thing they used AI for",
+      "category": "What they used AI for",
+      "tag": "Documents and writing > Office documents",
+      "interviews": 23089,
+      "share_of_all": 0.1234
+    },
+    {
+      "question": "Their most memorable moment with AI",
+      "category": "What the moment was about",
+      "tag": "Documents and writing > Office documents",
+      "interviews": 23061,
+      "share_of_all": 0.1233
+    },
+    {
+      "question": "Anything else they wanted to share",
+      "category": "What they added",
+      "tag": "AI's place in society > Humanity's shared good",
+      "interviews": 22846,
+      "share_of_all": 0.1221
+    },
+    {
+      "question": "A time AI made something better",
+      "category": "What the better time was about",
+      "tag": "Business and careers > Running a small business",
+      "interviews": 22690,
+      "share_of_all": 0.1213
+    },
+    {
+      "question": "Anything else they wanted to share",
+      "category": "What they added",
+      "tag": "Work and livelihoods",
+      "interviews": 22627,
+      "share_of_all": 0.1209
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What the worse time was about",
+      "tag": "Documents and writing",
+      "interviews": 22565,
+      "share_of_all": 0.1206
+    },
+    {
+      "question": "What they'd want Anthropic to do",
+      "category": "What they want from Anthropic",
+      "tag": "Improve Claude's responses",
+      "interviews": 22467,
+      "share_of_all": 0.1201
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What the worse time was about",
+      "tag": "AI products",
+      "interviews": 22440,
+      "share_of_all": 0.1199
+    },
+    {
+      "question": "What they'd like AI to help change",
+      "category": "The kind of change they want",
+      "tag": "Honest, accountable power",
+      "interviews": 22045,
+      "share_of_all": 0.1178
+    },
+    {
+      "question": "Their most memorable moment with AI",
+      "category": "What the moment was about",
+      "tag": "AI products",
+      "interviews": 22039,
+      "share_of_all": 0.1178
+    },
+    {
+      "question": "What they won't use AI for, or are uneasy about",
+      "category": "What they hold back from AI or feel uneasy about",
+      "tag": "Tasks they do themselves",
+      "interviews": 21958,
+      "share_of_all": 0.1174
+    },
+    {
+      "question": "Anything else they wanted to share",
+      "category": "What they added",
+      "tag": "AI's place in society > Public understanding of AI",
+      "interviews": 21865,
+      "share_of_all": 0.1169
+    },
+    {
+      "question": "What they wouldn't want AI to change",
+      "category": "Why they'd keep it",
+      "tag": "Safety",
+      "interviews": 21632,
+      "share_of_all": 0.1156
+    },
+    {
+      "question": "What they wouldn't want AI to change",
+      "category": "Why they'd keep it",
+      "tag": "Safety > Safety",
+      "interviews": 21632,
+      "share_of_all": 0.1156
+    },
+    {
+      "question": "What they'd like AI to help change",
+      "category": "The part of life they'd like changed",
+      "tag": "Science and technology > Scientific research",
+      "interviews": 21534,
+      "share_of_all": 0.1151
+    },
+    {
+      "question": "What they wouldn't want AI to change",
+      "category": "What they'd keep as it is",
+      "tag": "Work and the economy > Work and jobs",
+      "interviews": 21251,
+      "share_of_all": 0.1136
+    },
+    {
+      "question": "What they wouldn't want AI to change",
+      "category": "What they'd keep as it is",
+      "tag": "Arts, culture and media > The arts",
+      "interviews": 21245,
+      "share_of_all": 0.1136
+    },
+    {
+      "question": "What they won't use AI for, or are uneasy about",
+      "category": "What they hold back from AI or feel uneasy about",
+      "tag": "Other",
+      "interviews": 21102,
+      "share_of_all": 0.1128
+    },
+    {
+      "question": "What they won't use AI for, or are uneasy about",
+      "category": "What they hold back from AI or feel uneasy about",
+      "tag": "Other > Other",
+      "interviews": 21102,
+      "share_of_all": 0.1128
+    },
+    {
+      "question": "Their most memorable moment with AI",
+      "category": "What the moment was about",
+      "tag": "Creativity and play",
+      "interviews": 21090,
+      "share_of_all": 0.1127
+    },
+    {
+      "question": "A time AI made something better",
+      "category": "What the better time was about",
+      "tag": "Documents and writing > Writing and editing text",
+      "interviews": 21082,
+      "share_of_all": 0.1127
+    },
+    {
+      "question": "What they wouldn't want AI to change",
+      "category": "Why they'd keep it",
+      "tag": "Thinking for ourselves",
+      "interviews": 20966,
+      "share_of_all": 0.1121
+    },
+    {
+      "question": "What they wouldn't want AI to change",
+      "category": "Why they'd keep it",
+      "tag": "Thinking for ourselves > Thinking for ourselves",
+      "interviews": 20966,
+      "share_of_all": 0.1121
+    },
+    {
+      "question": "What they'd want Anthropic to do",
+      "category": "What they want from Anthropic",
+      "tag": "Help people and society > Keep AI a helper",
+      "interviews": 20931,
+      "share_of_all": 0.1119
+    },
+    {
+      "question": "What they'd like AI to help change",
+      "category": "The part of life they'd like changed",
+      "tag": "Work and the economy > How organizations run",
+      "interviews": 20926,
+      "share_of_all": 0.1118
+    },
+    {
+      "question": "What they won't use AI for, or are uneasy about",
+      "category": "What they hold back from AI or feel uneasy about",
+      "tag": "Own writing and ideas",
+      "interviews": 20851,
+      "share_of_all": 0.1114
+    },
+    {
+      "question": "What they'd like AI to help change",
+      "category": "The part of life they'd like changed",
+      "tag": "Work and the economy > Tedious work and long hours",
+      "interviews": 20718,
+      "share_of_all": 0.1107
+    },
+    {
+      "question": "What they'd want Anthropic to do",
+      "category": "What they want from Anthropic",
+      "tag": "Keep things as they are",
+      "interviews": 20387,
+      "share_of_all": 0.109
+    },
+    {
+      "question": "What they'd want Anthropic to do",
+      "category": "What they want from Anthropic",
+      "tag": "Keep things as they are > Keep things as they are",
+      "interviews": 20387,
+      "share_of_all": 0.109
+    },
+    {
+      "question": "The last thing they used AI for",
+      "category": "What they used AI for",
+      "tag": "Business and careers > Running a small business",
+      "interviews": 20267,
+      "share_of_all": 0.1083
+    },
+    {
+      "question": "What they'd like AI to help change",
+      "category": "The kind of change they want",
+      "tag": "Better health and science > Faster scientific discovery",
+      "interviews": 20166,
+      "share_of_all": 0.1078
+    },
+    {
+      "question": "What they'd want Anthropic to do",
+      "category": "What they want from Anthropic",
+      "tag": "Develop AI more safely > Stay true to its values",
+      "interviews": 20010,
+      "share_of_all": 0.1069
+    },
+    {
+      "question": "The last thing they used AI for",
+      "category": "What they used AI for",
+      "tag": "Documents and writing > Writing and editing text",
+      "interviews": 19697,
+      "share_of_all": 0.1053
+    },
+    {
+      "question": "Their most memorable moment with AI",
+      "category": "What the moment was about",
+      "tag": "Business and careers > Running a small business",
+      "interviews": 19621,
+      "share_of_all": 0.1049
+    },
+    {
+      "question": "A time AI made something better",
+      "category": "What the better time was about",
+      "tag": "Money and admin",
+      "interviews": 19595,
+      "share_of_all": 0.1047
+    },
+    {
+      "question": "Their most memorable moment with AI",
+      "category": "What the moment was about",
+      "tag": "Wellbeing and relationships",
+      "interviews": 19516,
+      "share_of_all": 0.1043
+    },
+    {
+      "question": "What they'd like AI to help change",
+      "category": "The part of life they'd like changed",
+      "tag": "Thinking and values",
+      "interviews": 19425,
+      "share_of_all": 0.1038
+    },
+    {
+      "question": "Their most memorable moment with AI",
+      "category": "What the moment was about",
+      "tag": "AI products > Comparing AI models",
+      "interviews": 18954,
+      "share_of_all": 0.1013
+    },
+    {
+      "question": "What they'd like AI to help change",
+      "category": "The kind of change they want",
+      "tag": "Less drudgery > Less repetitive work",
+      "interviews": 18938,
+      "share_of_all": 0.1012
+    },
+    {
+      "question": "What they'd like AI to help change",
+      "category": "The kind of change they want",
+      "tag": "Better-informed decisions > Better decisions",
+      "interviews": 18900,
+      "share_of_all": 0.101
+    },
+    {
+      "question": "What they'd want Anthropic to do",
+      "category": "What they want from Anthropic",
+      "tag": "Improve access to it > Lower prices",
+      "interviews": 18859,
+      "share_of_all": 0.1008
+    },
+    {
+      "question": "What they'd like AI to help change",
+      "category": "The kind of change they want",
+      "tag": "Better health and science > Healthier lives",
+      "interviews": 18709,
+      "share_of_all": 0.1
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What went wrong",
+      "tag": "Harm to thinking and wellbeing > Losing skills to dependence",
+      "interviews": 18674,
+      "share_of_all": 0.0998
+    },
+    {
+      "question": "The last thing they used AI for",
+      "category": "What they used AI for",
+      "tag": "Home and daily life",
+      "interviews": 18640,
+      "share_of_all": 0.0996
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What went wrong",
+      "tag": "Not following the request > Ignoring instructions",
+      "interviews": 18620,
+      "share_of_all": 0.0995
+    },
+    {
+      "question": "What they'd like AI to help change",
+      "category": "The kind of change they want",
+      "tag": "Fairer opportunity > Fairer access",
+      "interviews": 18467,
+      "share_of_all": 0.0987
+    },
+    {
+      "question": "The last thing they used AI for",
+      "category": "What they used AI for",
+      "tag": "Creativity and play",
+      "interviews": 18410,
+      "share_of_all": 0.0984
+    },
+    {
+      "question": "What they'd like AI to help change",
+      "category": "The kind of change they want",
+      "tag": "Smoother services > Faster, cheaper service",
+      "interviews": 17947,
+      "share_of_all": 0.0959
+    },
+    {
+      "question": "Anything else they wanted to share",
+      "category": "What they added",
+      "tag": "AI products and behavior",
+      "interviews": 17617,
+      "share_of_all": 0.0942
+    },
+    {
+      "question": "The last thing they used AI for",
+      "category": "What they used AI for",
+      "tag": "Money and admin",
+      "interviews": 17298,
+      "share_of_all": 0.0925
+    },
+    {
+      "question": "Their most memorable moment with AI",
+      "category": "What the moment was about",
+      "tag": "Software and automation > Automating computer work",
+      "interviews": 17255,
+      "share_of_all": 0.0922
+    },
+    {
+      "question": "Their most memorable moment with AI",
+      "category": "What the moment was about",
+      "tag": "Learning and research > Learning about a topic",
+      "interviews": 17219,
+      "share_of_all": 0.092
+    },
+    {
+      "question": "A time AI made something better",
+      "category": "What the better time was about",
+      "tag": "Creativity and play",
+      "interviews": 17066,
+      "share_of_all": 0.0912
+    },
+    {
+      "question": "Their most memorable moment with AI",
+      "category": "What the moment was about",
+      "tag": "Home and daily life",
+      "interviews": 16484,
+      "share_of_all": 0.0881
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What went wrong",
+      "tag": "Poor or broken work > Shallow or generic output",
+      "interviews": 16421,
+      "share_of_all": 0.0878
+    },
+    {
+      "question": "What they won't use AI for, or are uneasy about",
+      "category": "What they hold back from AI or feel uneasy about",
+      "tag": "Health, money and legal questions",
+      "interviews": 16379,
+      "share_of_all": 0.0875
+    },
+    {
+      "question": "What they wouldn't want AI to change",
+      "category": "Why they'd keep it",
+      "tag": "Human dignity",
+      "interviews": 16368,
+      "share_of_all": 0.0875
+    },
+    {
+      "question": "What they wouldn't want AI to change",
+      "category": "Why they'd keep it",
+      "tag": "Human dignity > Human dignity",
+      "interviews": 16368,
+      "share_of_all": 0.0875
+    },
+    {
+      "question": "What they'd like AI to help change",
+      "category": "The part of life they'd like changed",
+      "tag": "Other",
+      "interviews": 16302,
+      "share_of_all": 0.0871
+    },
+    {
+      "question": "What they'd like AI to help change",
+      "category": "The part of life they'd like changed",
+      "tag": "Other > Other",
+      "interviews": 16302,
+      "share_of_all": 0.0871
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What the worse time was about",
+      "tag": "Creativity and play",
+      "interviews": 16227,
+      "share_of_all": 0.0867
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What went wrong",
+      "tag": "Harm to jobs and reputation",
+      "interviews": 15701,
+      "share_of_all": 0.0839
+    },
+    {
+      "question": "What they wouldn't want AI to change",
+      "category": "What they'd keep as it is",
+      "tag": "Government and military",
+      "interviews": 15645,
+      "share_of_all": 0.0836
+    },
+    {
+      "question": "What they'd like AI to help change",
+      "category": "The part of life they'd like changed",
+      "tag": "Work and the economy > Economy and inequality",
+      "interviews": 15644,
+      "share_of_all": 0.0836
+    },
+    {
+      "question": "What they won't use AI for, or are uneasy about",
+      "category": "What they hold back from AI or feel uneasy about",
+      "tag": "Visual and audio media",
+      "interviews": 15388,
+      "share_of_all": 0.0822
+    },
+    {
+      "question": "What they'd want Anthropic to do",
+      "category": "What they want from Anthropic",
+      "tag": "Speed up development and remove restrictions",
+      "interviews": 15037,
+      "share_of_all": 0.0804
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What the worse time was about",
+      "tag": "AI products > Comparing AI models",
+      "interviews": 14769,
+      "share_of_all": 0.0789
+    },
+    {
+      "question": "Their most memorable moment with AI",
+      "category": "What the moment was about",
+      "tag": "Society and AI > AI minds and consciousness",
+      "interviews": 14733,
+      "share_of_all": 0.0787
+    },
+    {
+      "question": "What they'd like AI to help change",
+      "category": "The kind of change they want",
+      "tag": "Better learning > Deeper understanding",
+      "interviews": 14577,
+      "share_of_all": 0.0779
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What the worse time was about",
+      "tag": "Society and AI > Jobs and workload",
+      "interviews": 14559,
+      "share_of_all": 0.0778
+    },
+    {
+      "question": "What they won't use AI for, or are uneasy about",
+      "category": "What they hold back from AI or feel uneasy about",
+      "tag": "Letting AI decide or act alone > Acting without human review",
+      "interviews": 14534,
+      "share_of_all": 0.0777
+    },
+    {
+      "question": "What they wouldn't want AI to change",
+      "category": "Why they'd keep it",
+      "tag": "Meaningful work",
+      "interviews": 14502,
+      "share_of_all": 0.0775
+    },
+    {
+      "question": "What they wouldn't want AI to change",
+      "category": "Why they'd keep it",
+      "tag": "Meaningful work > Meaningful work",
+      "interviews": 14502,
+      "share_of_all": 0.0775
+    },
+    {
+      "question": "What they'd want Anthropic to do",
+      "category": "What they want from Anthropic",
+      "tag": "Improve Claude's responses > Improve answer quality",
+      "interviews": 14479,
+      "share_of_all": 0.0774
+    },
+    {
+      "question": "What they won't use AI for, or are uneasy about",
+      "category": "What they hold back from AI or feel uneasy about",
+      "tag": "Personal and inner life > Personal feelings and mental health",
+      "interviews": 14275,
+      "share_of_all": 0.0763
+    },
+    {
+      "question": "Anything else they wanted to share",
+      "category": "What they added",
+      "tag": "Direction and impact of AI > AI's overall impact",
+      "interviews": 14128,
+      "share_of_all": 0.0755
+    },
+    {
+      "question": "A time AI made something better",
+      "category": "What the better time was about",
+      "tag": "Software and automation > Automating computer work",
+      "interviews": 14064,
+      "share_of_all": 0.0752
+    },
+    {
+      "question": "Their most memorable moment with AI",
+      "category": "What the moment was about",
+      "tag": "Learning and research > Science and engineering",
+      "interviews": 14045,
+      "share_of_all": 0.0751
+    },
+    {
+      "question": "The last thing they used AI for",
+      "category": "What they used AI for",
+      "tag": "Learning and research > Science and engineering",
+      "interviews": 14014,
+      "share_of_all": 0.0749
+    },
+    {
+      "question": "Their most memorable moment with AI",
+      "category": "What the moment was about",
+      "tag": "Wellbeing and relationships > Emotions and mental health",
+      "interviews": 13832,
+      "share_of_all": 0.0739
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What went wrong",
+      "tag": "Bad judgment or tone",
+      "interviews": 13810,
+      "share_of_all": 0.0738
+    },
+    {
+      "question": "What they'd like AI to help change",
+      "category": "The kind of change they want",
+      "tag": "Safer, more peaceful world",
+      "interviews": 13698,
+      "share_of_all": 0.0732
+    },
+    {
+      "question": "What they'd want Anthropic to do",
+      "category": "What they want from Anthropic",
+      "tag": "Other",
+      "interviews": 13683,
+      "share_of_all": 0.0731
+    },
+    {
+      "question": "What they'd want Anthropic to do",
+      "category": "What they want from Anthropic",
+      "tag": "Other > Other",
+      "interviews": 13683,
+      "share_of_all": 0.0731
+    },
+    {
+      "question": "What they'd like AI to help change",
+      "category": "The part of life they'd like changed",
+      "tag": "Justice and safety",
+      "interviews": 13672,
+      "share_of_all": 0.0731
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What went wrong",
+      "tag": "Not following the request > Losing track or drifting",
+      "interviews": 13657,
+      "share_of_all": 0.073
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What the worse time was about",
+      "tag": "Creativity and play > Images, video and music",
+      "interviews": 13462,
+      "share_of_all": 0.072
+    },
+    {
+      "question": "Their most memorable moment with AI",
+      "category": "What the moment was about",
+      "tag": "Creativity and play > Images, video and music",
+      "interviews": 13270,
+      "share_of_all": 0.0709
+    },
+    {
+      "question": "A time AI made something better",
+      "category": "What the better time was about",
+      "tag": "Wellbeing and relationships > Health and fitness",
+      "interviews": 13262,
+      "share_of_all": 0.0709
+    },
+    {
+      "question": "Their most memorable moment with AI",
+      "category": "What the moment was about",
+      "tag": "Learning and research > Learning to use AI",
+      "interviews": 13159,
+      "share_of_all": 0.0703
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What the worse time was about",
+      "tag": "Society and AI > Wider effects > Thinking and learning",
+      "interviews": 12965,
+      "share_of_all": 0.0693
+    },
+    {
+      "question": "A time AI made something better",
+      "category": "What the better time was about",
+      "tag": "Learning and research > Science and engineering",
+      "interviews": 12942,
+      "share_of_all": 0.0692
+    },
+    {
+      "question": "A time AI made something better",
+      "category": "What the better time was about",
+      "tag": "Creativity and play > Images, video and music",
+      "interviews": 12518,
+      "share_of_all": 0.0669
+    },
+    {
+      "question": "The last thing they used AI for",
+      "category": "What they used AI for",
+      "tag": "Creativity and play > Images, video and music",
+      "interviews": 12319,
+      "share_of_all": 0.0658
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What the worse time was about",
+      "tag": "Documents and writing > Office documents",
+      "interviews": 12252,
+      "share_of_all": 0.0655
+    },
+    {
+      "question": "What they'd like AI to help change",
+      "category": "The part of life they'd like changed",
+      "tag": "Thinking and values > How people think",
+      "interviews": 12220,
+      "share_of_all": 0.0653
+    },
+    {
+      "question": "What they won't use AI for, or are uneasy about",
+      "category": "What they hold back from AI or feel uneasy about",
+      "tag": "Letting AI decide or act alone > Important decisions",
+      "interviews": 12193,
+      "share_of_all": 0.0652
+    },
+    {
+      "question": "What they'd want Anthropic to do",
+      "category": "What they want from Anthropic",
+      "tag": "Improve access to it > Raise usage limits",
+      "interviews": 12189,
+      "share_of_all": 0.0651
+    },
+    {
+      "question": "What they'd want Anthropic to do",
+      "category": "What they want from Anthropic",
+      "tag": "Develop AI more safely > Be more transparent",
+      "interviews": 12113,
+      "share_of_all": 0.0647
+    },
+    {
+      "question": "The last thing they used AI for",
+      "category": "What they used AI for",
+      "tag": "Learning and research > Studying for school",
+      "interviews": 11993,
+      "share_of_all": 0.0641
+    },
+    {
+      "question": "Their most memorable moment with AI",
+      "category": "What the moment was about",
+      "tag": "Documents and writing > Writing and editing text",
+      "interviews": 11981,
+      "share_of_all": 0.064
+    },
+    {
+      "question": "What they won't use AI for, or are uneasy about",
+      "category": "What they hold back from AI or feel uneasy about",
+      "tag": "Visual and audio media > Images and visual design",
+      "interviews": 11965,
+      "share_of_all": 0.064
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What the worse time was about",
+      "tag": "Wellbeing and relationships",
+      "interviews": 11802,
+      "share_of_all": 0.0631
+    },
+    {
+      "question": "Their most memorable moment with AI",
+      "category": "What the moment was about",
+      "tag": "Money and admin",
+      "interviews": 11739,
+      "share_of_all": 0.0627
+    },
+    {
+      "question": "A time AI made something better",
+      "category": "What the better time was about",
+      "tag": "Wellbeing and relationships > Emotions and mental health",
+      "interviews": 11653,
+      "share_of_all": 0.0623
+    },
+    {
+      "question": "Anything else they wanted to share",
+      "category": "What they added",
+      "tag": "Business and governance > Company profit motives",
+      "interviews": 11634,
+      "share_of_all": 0.0622
+    },
+    {
+      "question": "What they'd like AI to help change",
+      "category": "The kind of change they want",
+      "tag": "Better learning > Personalized learning",
+      "interviews": 11583,
+      "share_of_all": 0.0619
+    },
+    {
+      "question": "A time AI made something better",
+      "category": "What the better time was about",
+      "tag": "Society and AI",
+      "interviews": 11553,
+      "share_of_all": 0.0617
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What the worse time was about",
+      "tag": "Documents and writing > Writing and editing text",
+      "interviews": 11331,
+      "share_of_all": 0.0606
+    },
+    {
+      "question": "A time AI made something better",
+      "category": "What the better time was about",
+      "tag": "Learning and research > Studying for school",
+      "interviews": 11290,
+      "share_of_all": 0.0603
+    },
+    {
+      "question": "The last thing they used AI for",
+      "category": "What they used AI for",
+      "tag": "Wellbeing and relationships",
+      "interviews": 11108,
+      "share_of_all": 0.0594
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What went wrong",
+      "tag": "Harm to jobs and reputation > Lost jobs or work",
+      "interviews": 11077,
+      "share_of_all": 0.0592
+    },
+    {
+      "question": "What they wouldn't want AI to change",
+      "category": "Why they'd keep it",
+      "tag": "Other",
+      "interviews": 11044,
+      "share_of_all": 0.059
+    },
+    {
+      "question": "What they wouldn't want AI to change",
+      "category": "Why they'd keep it",
+      "tag": "Other > Other",
+      "interviews": 11044,
+      "share_of_all": 0.059
+    },
+    {
+      "question": "What they'd like AI to help change",
+      "category": "The kind of change they want",
+      "tag": "Less drudgery > Less paperwork",
+      "interviews": 11037,
+      "share_of_all": 0.059
+    },
+    {
+      "question": "A time AI made something better",
+      "category": "What the better time was about",
+      "tag": "Home and daily life > Making decisions",
+      "interviews": 10908,
+      "share_of_all": 0.0583
+    },
+    {
+      "question": "What they'd like AI to help change",
+      "category": "The part of life they'd like changed",
+      "tag": "Work and the economy > Jobs and hiring",
+      "interviews": 10842,
+      "share_of_all": 0.0579
+    },
+    {
+      "question": "What they'd like AI to help change",
+      "category": "The kind of change they want",
+      "tag": "Honest, accountable power > Less corruption",
+      "interviews": 10722,
+      "share_of_all": 0.0573
+    },
+    {
+      "question": "What they wouldn't want AI to change",
+      "category": "What they'd keep as it is",
+      "tag": "Education",
+      "interviews": 10699,
+      "share_of_all": 0.0572
+    },
+    {
+      "question": "What they wouldn't want AI to change",
+      "category": "What they'd keep as it is",
+      "tag": "Education > Education",
+      "interviews": 10699,
+      "share_of_all": 0.0572
+    },
+    {
+      "question": "What they won't use AI for, or are uneasy about",
+      "category": "What they hold back from AI or feel uneasy about",
+      "tag": "Tasks they do themselves > Work they want to do themselves",
+      "interviews": 10581,
+      "share_of_all": 0.0566
+    },
+    {
+      "question": "Anything else they wanted to share",
+      "category": "What they added",
+      "tag": "Human skills and thinking > Learning and education",
+      "interviews": 10579,
+      "share_of_all": 0.0565
+    },
+    {
+      "question": "Anything else they wanted to share",
+      "category": "What they added",
+      "tag": "Health and wellbeing",
+      "interviews": 10566,
+      "share_of_all": 0.0565
+    },
+    {
+      "question": "Anything else they wanted to share",
+      "category": "What they added",
+      "tag": "AI products and behavior > AI products and features",
+      "interviews": 10482,
+      "share_of_all": 0.056
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What went wrong",
+      "tag": "Harm to others > Errors passed on unchecked",
+      "interviews": 10455,
+      "share_of_all": 0.0559
+    },
+    {
+      "question": "What they'd like AI to help change",
+      "category": "The part of life they'd like changed",
+      "tag": "Education and learning > Public access to knowledge",
+      "interviews": 10314,
+      "share_of_all": 0.0551
+    },
+    {
+      "question": "What they won't use AI for, or are uneasy about",
+      "category": "What they hold back from AI or feel uneasy about",
+      "tag": "Facts and figures",
+      "interviews": 10296,
+      "share_of_all": 0.055
+    },
+    {
+      "question": "What they wouldn't want AI to change",
+      "category": "What they'd keep as it is",
+      "tag": "Government and military > Law and government",
+      "interviews": 10179,
+      "share_of_all": 0.0544
+    },
+    {
+      "question": "Anything else they wanted to share",
+      "category": "What they added",
+      "tag": "Business and governance > Price and access",
+      "interviews": 10175,
+      "share_of_all": 0.0544
+    },
+    {
+      "question": "A time AI made something better",
+      "category": "What the better time was about",
+      "tag": "Money and admin > Legal and official paperwork",
+      "interviews": 10161,
+      "share_of_all": 0.0543
+    },
+    {
+      "question": "What they won't use AI for, or are uneasy about",
+      "category": "What they hold back from AI or feel uneasy about",
+      "tag": "Own writing and ideas > Messages in their own name",
+      "interviews": 9895,
+      "share_of_all": 0.0529
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What the worse time was about",
+      "tag": "Business and careers",
+      "interviews": 9889,
+      "share_of_all": 0.0529
+    },
+    {
+      "question": "What they won't use AI for, or are uneasy about",
+      "category": "What they hold back from AI or feel uneasy about",
+      "tag": "Health, money and legal questions > Health and medical questions",
+      "interviews": 9825,
+      "share_of_all": 0.0525
+    },
+    {
+      "question": "What they wouldn't want AI to change",
+      "category": "What they'd keep as it is",
+      "tag": "Science and technology",
+      "interviews": 9824,
+      "share_of_all": 0.0525
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What went wrong",
+      "tag": "Not following the request > Unstated assumptions",
+      "interviews": 9809,
+      "share_of_all": 0.0524
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What the worse time was about",
+      "tag": "AI products > AI plans and usage limits",
+      "interviews": 9639,
+      "share_of_all": 0.0515
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What went wrong",
+      "tag": "Bad judgment or tone > Flattery or bias",
+      "interviews": 9593,
+      "share_of_all": 0.0513
+    },
+    {
+      "question": "What they'd like AI to help change",
+      "category": "The part of life they'd like changed",
+      "tag": "Science and technology > AI safety rules",
+      "interviews": 9523,
+      "share_of_all": 0.0509
+    },
+    {
+      "question": "What they'd like AI to help change",
+      "category": "The part of life they'd like changed",
+      "tag": "Government and politics > One-size-fits-all systems",
+      "interviews": 9447,
+      "share_of_all": 0.0505
+    },
+    {
+      "question": "The last thing they used AI for",
+      "category": "What they used AI for",
+      "tag": "Other",
+      "interviews": 9403,
+      "share_of_all": 0.0503
+    },
+    {
+      "question": "The last thing they used AI for",
+      "category": "What they used AI for",
+      "tag": "Other > Other",
+      "interviews": 9403,
+      "share_of_all": 0.0503
+    },
+    {
+      "question": "What they wouldn't want AI to change",
+      "category": "Why they'd keep it",
+      "tag": "Fairness",
+      "interviews": 9339,
+      "share_of_all": 0.0499
+    },
+    {
+      "question": "What they wouldn't want AI to change",
+      "category": "Why they'd keep it",
+      "tag": "Fairness > Fairness",
+      "interviews": 9339,
+      "share_of_all": 0.0499
+    },
+    {
+      "question": "The last thing they used AI for",
+      "category": "What they used AI for",
+      "tag": "Software and automation > Automating computer work",
+      "interviews": 9319,
+      "share_of_all": 0.0498
+    },
+    {
+      "question": "What they'd want Anthropic to do",
+      "category": "What they want from Anthropic",
+      "tag": "Develop AI more safely > Work with others on AI",
+      "interviews": 9316,
+      "share_of_all": 0.0498
+    },
+    {
+      "question": "Anything else they wanted to share",
+      "category": "What they added",
+      "tag": "Work and livelihoods > Jobs and employment",
+      "interviews": 9017,
+      "share_of_all": 0.0482
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What the worse time was about",
+      "tag": "Learning and research > Learning to use AI",
+      "interviews": 9008,
+      "share_of_all": 0.0481
+    },
+    {
+      "question": "What they'd want Anthropic to do",
+      "category": "What they want from Anthropic",
+      "tag": "Help people and society > Solve major world problems",
+      "interviews": 8982,
+      "share_of_all": 0.048
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What went wrong",
+      "tag": "Harm to others > Fake media online",
+      "interviews": 8867,
+      "share_of_all": 0.0474
+    },
+    {
+      "question": "Their most memorable moment with AI",
+      "category": "What the moment was about",
+      "tag": "Learning and research > Studying for school",
+      "interviews": 8799,
+      "share_of_all": 0.047
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What the worse time was about",
+      "tag": "Money and admin",
+      "interviews": 8775,
+      "share_of_all": 0.0469
+    },
+    {
+      "question": "What they'd like AI to help change",
+      "category": "The part of life they'd like changed",
+      "tag": "Climate and infrastructure",
+      "interviews": 8764,
+      "share_of_all": 0.0468
+    },
+    {
+      "question": "What they wouldn't want AI to change",
+      "category": "Why they'd keep it",
+      "tag": "Truth",
+      "interviews": 8662,
+      "share_of_all": 0.0463
+    },
+    {
+      "question": "What they wouldn't want AI to change",
+      "category": "Why they'd keep it",
+      "tag": "Truth > Truth",
+      "interviews": 8662,
+      "share_of_all": 0.0463
+    },
+    {
+      "question": "What they'd like AI to help change",
+      "category": "The part of life they'd like changed",
+      "tag": "Science and technology > Tech industry",
+      "interviews": 8436,
+      "share_of_all": 0.0451
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What went wrong",
+      "tag": "Other",
+      "interviews": 8304,
+      "share_of_all": 0.0444
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What went wrong",
+      "tag": "Other > Other",
+      "interviews": 8304,
+      "share_of_all": 0.0444
+    },
+    {
+      "question": "Their most memorable moment with AI",
+      "category": "What the moment was about",
+      "tag": "Society and AI > Wider effects",
+      "interviews": 8177,
+      "share_of_all": 0.0437
+    },
+    {
+      "question": "A time AI made something better",
+      "category": "What the better time was about",
+      "tag": "Learning and research > Learning to use AI",
+      "interviews": 8143,
+      "share_of_all": 0.0435
+    },
+    {
+      "question": "Anything else they wanted to share",
+      "category": "What they added",
+      "tag": "AI products and behavior > How AI communicates",
+      "interviews": 8110,
+      "share_of_all": 0.0433
+    },
+    {
+      "question": "Anything else they wanted to share",
+      "category": "What they added",
+      "tag": "AI's nature and meaning",
+      "interviews": 8083,
+      "share_of_all": 0.0432
+    },
+    {
+      "question": "Their most memorable moment with AI",
+      "category": "What the moment was about",
+      "tag": "Home and daily life > Making decisions",
+      "interviews": 8054,
+      "share_of_all": 0.043
+    },
+    {
+      "question": "What they won't use AI for, or are uneasy about",
+      "category": "What they hold back from AI or feel uneasy about",
+      "tag": "Tasks they do themselves > Schoolwork and research",
+      "interviews": 8027,
+      "share_of_all": 0.0429
+    },
+    {
+      "question": "What they won't use AI for, or are uneasy about",
+      "category": "What they hold back from AI or feel uneasy about",
+      "tag": "Own writing and ideas > Creative writing",
+      "interviews": 8017,
+      "share_of_all": 0.0428
+    },
+    {
+      "question": "What they'd like AI to help change",
+      "category": "The kind of change they want",
+      "tag": "Better learning > Personal growth",
+      "interviews": 7999,
+      "share_of_all": 0.0428
+    },
+    {
+      "question": "What they'd like AI to help change",
+      "category": "The part of life they'd like changed",
+      "tag": "Thinking and values > Community ties and values",
+      "interviews": 7990,
+      "share_of_all": 0.0427
+    },
+    {
+      "question": "Anything else they wanted to share",
+      "category": "What they added",
+      "tag": "Health and wellbeing > Emotional and mental health",
+      "interviews": 7971,
+      "share_of_all": 0.0426
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What the worse time was about",
+      "tag": "Business and careers > Running a small business",
+      "interviews": 7843,
+      "share_of_all": 0.0419
+    },
+    {
+      "question": "What they'd like AI to help change",
+      "category": "The kind of change they want",
+      "tag": "Fairer opportunity > Fairer wealth sharing",
+      "interviews": 7782,
+      "share_of_all": 0.0416
+    },
+    {
+      "question": "What they'd like AI to help change",
+      "category": "The part of life they'd like changed",
+      "tag": "Education and learning > Digital skills",
+      "interviews": 7743,
+      "share_of_all": 0.0414
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What the worse time was about",
+      "tag": "Other",
+      "interviews": 7726,
+      "share_of_all": 0.0413
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What the worse time was about",
+      "tag": "Other > Other",
+      "interviews": 7726,
+      "share_of_all": 0.0413
+    },
+    {
+      "question": "What they'd want Anthropic to do",
+      "category": "What they want from Anthropic",
+      "tag": "Develop AI more safely > Block harmful misuse",
+      "interviews": 7675,
+      "share_of_all": 0.041
+    },
+    {
+      "question": "What they'd like AI to help change",
+      "category": "The kind of change they want",
+      "tag": "Smoother services > Modernized systems",
+      "interviews": 7621,
+      "share_of_all": 0.0407
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What the worse time was about",
+      "tag": "Home and daily life",
+      "interviews": 7608,
+      "share_of_all": 0.0407
+    },
+    {
+      "question": "A time AI made something better",
+      "category": "What the better time was about",
+      "tag": "Learning and research > Teaching others",
+      "interviews": 7456,
+      "share_of_all": 0.0399
+    },
+    {
+      "question": "What they wouldn't want AI to change",
+      "category": "What they'd keep as it is",
+      "tag": "Relationships > Family and romance",
+      "interviews": 7455,
+      "share_of_all": 0.0398
+    },
+    {
+      "question": "A time AI made something better",
+      "category": "What the better time was about",
+      "tag": "Home and daily life > Schedules and reminders",
+      "interviews": 7427,
+      "share_of_all": 0.0397
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What went wrong",
+      "tag": "Poor or broken work > Destroying existing work",
+      "interviews": 7396,
+      "share_of_all": 0.0395
+    },
+    {
+      "question": "A time AI made something better",
+      "category": "What the better time was about",
+      "tag": "Other",
+      "interviews": 7361,
+      "share_of_all": 0.0393
+    },
+    {
+      "question": "A time AI made something better",
+      "category": "What the better time was about",
+      "tag": "Other > Other",
+      "interviews": 7361,
+      "share_of_all": 0.0393
+    },
+    {
+      "question": "What they'd like AI to help change",
+      "category": "The kind of change they want",
+      "tag": "More AI in society > Wider AI literacy",
+      "interviews": 7294,
+      "share_of_all": 0.039
+    },
+    {
+      "question": "What they wouldn't want AI to change",
+      "category": "Why they'd keep it",
+      "tag": "Personal freedom",
+      "interviews": 7257,
+      "share_of_all": 0.0388
+    },
+    {
+      "question": "What they wouldn't want AI to change",
+      "category": "Why they'd keep it",
+      "tag": "Personal freedom > Personal freedom",
+      "interviews": 7257,
+      "share_of_all": 0.0388
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What the worse time was about",
+      "tag": "Society and AI > Wider effects > Online information and debate",
+      "interviews": 7239,
+      "share_of_all": 0.0387
+    },
+    {
+      "question": "What they won't use AI for, or are uneasy about",
+      "category": "What they hold back from AI or feel uneasy about",
+      "tag": "Sharing private and sensitive data > Confidential work documents",
+      "interviews": 7198,
+      "share_of_all": 0.0385
+    },
+    {
+      "question": "The last thing they used AI for",
+      "category": "What they used AI for",
+      "tag": "Wellbeing and relationships > Health and fitness",
+      "interviews": 7180,
+      "share_of_all": 0.0384
+    },
+    {
+      "question": "Anything else they wanted to share",
+      "category": "What they added",
+      "tag": "Harms and safeguards > Fake and low-quality output",
+      "interviews": 7128,
+      "share_of_all": 0.0381
+    },
+    {
+      "question": "What they wouldn't want AI to change",
+      "category": "What they'd keep as it is",
+      "tag": "Government and military > The military",
+      "interviews": 7117,
+      "share_of_all": 0.038
+    },
+    {
+      "question": "The last thing they used AI for",
+      "category": "What they used AI for",
+      "tag": "Money and admin > Legal and official paperwork",
+      "interviews": 7067,
+      "share_of_all": 0.0378
+    },
+    {
+      "question": "What they'd want Anthropic to do",
+      "category": "What they want from Anthropic",
+      "tag": "Speed up development and remove restrictions > Speed up development",
+      "interviews": 6993,
+      "share_of_all": 0.0374
+    },
+    {
+      "question": "What they won't use AI for, or are uneasy about",
+      "category": "What they hold back from AI or feel uneasy about",
+      "tag": "Sharing private and sensitive data > Bank and card details",
+      "interviews": 6951,
+      "share_of_all": 0.0372
+    },
+    {
+      "question": "What they won't use AI for, or are uneasy about",
+      "category": "What they hold back from AI or feel uneasy about",
+      "tag": "Personal and inner life > Relationship advice",
+      "interviews": 6923,
+      "share_of_all": 0.037
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What went wrong",
+      "tag": "Lost time and access > Tool unavailable or capped",
+      "interviews": 6898,
+      "share_of_all": 0.0369
+    },
+    {
+      "question": "What they'd like AI to help change",
+      "category": "The kind of change they want",
+      "tag": "AI under human control > Stricter rules on AI",
+      "interviews": 6693,
+      "share_of_all": 0.0358
+    },
+    {
+      "question": "A time AI made something better",
+      "category": "What the better time was about",
+      "tag": "Home and daily life > Homes and vehicles",
+      "interviews": 6690,
+      "share_of_all": 0.0358
+    },
+    {
+      "question": "What they'd like AI to help change",
+      "category": "The kind of change they want",
+      "tag": "Honest, accountable power > Clearer rules and systems",
+      "interviews": 6668,
+      "share_of_all": 0.0356
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What the worse time was about",
+      "tag": "Learning and research > Science and engineering",
+      "interviews": 6581,
+      "share_of_all": 0.0352
+    },
+    {
+      "question": "The last thing they used AI for",
+      "category": "What they used AI for",
+      "tag": "Money and admin > Money and investing",
+      "interviews": 6561,
+      "share_of_all": 0.0351
+    },
+    {
+      "question": "Anything else they wanted to share",
+      "category": "What they added",
+      "tag": "AI's nature and meaning > AI's mind and moral status",
+      "interviews": 6503,
+      "share_of_all": 0.0348
+    },
+    {
+      "question": "What they'd like AI to help change",
+      "category": "The part of life they'd like changed",
+      "tag": "Culture and media",
+      "interviews": 6486,
+      "share_of_all": 0.0347
+    },
+    {
+      "question": "A time AI made something better",
+      "category": "What the better time was about",
+      "tag": "Money and admin > Money and investing",
+      "interviews": 6456,
+      "share_of_all": 0.0345
+    },
+    {
+      "question": "What they won't use AI for, or are uneasy about",
+      "category": "What they hold back from AI or feel uneasy about",
+      "tag": "Facts and figures > Facts and lookups",
+      "interviews": 6442,
+      "share_of_all": 0.0344
+    },
+    {
+      "question": "What they won't use AI for, or are uneasy about",
+      "category": "What they hold back from AI or feel uneasy about",
+      "tag": "Health, money and legal questions > Money decisions",
+      "interviews": 6430,
+      "share_of_all": 0.0344
+    },
+    {
+      "question": "What they'd want Anthropic to do",
+      "category": "What they want from Anthropic",
+      "tag": "Rethink company direction",
+      "interviews": 6366,
+      "share_of_all": 0.034
+    },
+    {
+      "question": "What they'd like AI to help change",
+      "category": "The part of life they'd like changed",
+      "tag": "Climate and infrastructure > Climate and energy",
+      "interviews": 6323,
+      "share_of_all": 0.0338
+    },
+    {
+      "question": "What they wouldn't want AI to change",
+      "category": "What they'd keep as it is",
+      "tag": "Arts, culture and media > News and media",
+      "interviews": 6265,
+      "share_of_all": 0.0335
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What the worse time was about",
+      "tag": "Learning and research > Studying for school",
+      "interviews": 6206,
+      "share_of_all": 0.0332
+    },
+    {
+      "question": "What they'd like AI to help change",
+      "category": "The kind of change they want",
+      "tag": "Better-informed decisions > Less misinformation",
+      "interviews": 6194,
+      "share_of_all": 0.0331
+    },
+    {
+      "question": "Anything else they wanted to share",
+      "category": "What they added",
+      "tag": "Work and livelihoods > Time and productivity",
+      "interviews": 6182,
+      "share_of_all": 0.033
+    },
+    {
+      "question": "A time AI made something better",
+      "category": "What the better time was about",
+      "tag": "Society and AI > Jobs and workload",
+      "interviews": 6158,
+      "share_of_all": 0.0329
+    },
+    {
+      "question": "Anything else they wanted to share",
+      "category": "What they added",
+      "tag": "Work and livelihoods > What individuals can build",
+      "interviews": 6134,
+      "share_of_all": 0.0328
+    },
+    {
+      "question": "Their most memorable moment with AI",
+      "category": "What the moment was about",
+      "tag": "Other",
+      "interviews": 6096,
+      "share_of_all": 0.0326
+    },
+    {
+      "question": "Their most memorable moment with AI",
+      "category": "What the moment was about",
+      "tag": "Other > Other",
+      "interviews": 6096,
+      "share_of_all": 0.0326
+    },
+    {
+      "question": "What they'd want Anthropic to do",
+      "category": "What they want from Anthropic",
+      "tag": "Develop AI more safely > Refuse military use",
+      "interviews": 6059,
+      "share_of_all": 0.0324
+    },
+    {
+      "question": "What they wouldn't want AI to change",
+      "category": "What they'd keep as it is",
+      "tag": "Science and technology > Research and tech",
+      "interviews": 6051,
+      "share_of_all": 0.0323
+    },
+    {
+      "question": "What they wouldn't want AI to change",
+      "category": "What they'd keep as it is",
+      "tag": "Health care",
+      "interviews": 5995,
+      "share_of_all": 0.032
+    },
+    {
+      "question": "What they wouldn't want AI to change",
+      "category": "What they'd keep as it is",
+      "tag": "Health care > Health care",
+      "interviews": 5995,
+      "share_of_all": 0.032
+    },
+    {
+      "question": "What they wouldn't want AI to change",
+      "category": "Why they'd keep it",
+      "tag": "The natural course of life",
+      "interviews": 5986,
+      "share_of_all": 0.032
+    },
+    {
+      "question": "What they wouldn't want AI to change",
+      "category": "Why they'd keep it",
+      "tag": "The natural course of life > The natural course of life",
+      "interviews": 5986,
+      "share_of_all": 0.032
+    },
+    {
+      "question": "Their most memorable moment with AI",
+      "category": "What the moment was about",
+      "tag": "Money and admin > Legal and official paperwork",
+      "interviews": 5958,
+      "share_of_all": 0.0318
+    },
+    {
+      "question": "Anything else they wanted to share",
+      "category": "What they added",
+      "tag": "Harms and safeguards > Environment and resources",
+      "interviews": 5870,
+      "share_of_all": 0.0314
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What went wrong",
+      "tag": "Harm to thinking and wellbeing > Too much to take in",
+      "interviews": 5869,
+      "share_of_all": 0.0314
+    },
+    {
+      "question": "Anything else they wanted to share",
+      "category": "What they added",
+      "tag": "Business and governance > Regulation and law",
+      "interviews": 5827,
+      "share_of_all": 0.0311
+    },
+    {
+      "question": "What they won't use AI for, or are uneasy about",
+      "category": "What they hold back from AI or feel uneasy about",
+      "tag": "Harmful or illicit content",
+      "interviews": 5775,
+      "share_of_all": 0.0309
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What went wrong",
+      "tag": "Harm to thinking and wellbeing > Getting too attached to AI",
+      "interviews": 5709,
+      "share_of_all": 0.0305
+    },
+    {
+      "question": "What they'd want Anthropic to do",
+      "category": "What they want from Anthropic",
+      "tag": "Develop AI more safely > Protect user privacy",
+      "interviews": 5708,
+      "share_of_all": 0.0305
+    },
+    {
+      "question": "What they won't use AI for, or are uneasy about",
+      "category": "What they hold back from AI or feel uneasy about",
+      "tag": "Own writing and ideas > Original ideas",
+      "interviews": 5706,
+      "share_of_all": 0.0305
+    },
+    {
+      "question": "The last thing they used AI for",
+      "category": "What they used AI for",
+      "tag": "Home and daily life > Making decisions",
+      "interviews": 5657,
+      "share_of_all": 0.0302
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What went wrong",
+      "tag": "Harm to jobs and reputation > Stigma or pressure from others",
+      "interviews": 5602,
+      "share_of_all": 0.0299
+    },
+    {
+      "question": "What they'd like AI to help change",
+      "category": "The kind of change they want",
+      "tag": "Safer, more peaceful world > Less harm to nature",
+      "interviews": 5573,
+      "share_of_all": 0.0298
+    },
+    {
+      "question": "A time AI made something better",
+      "category": "What the better time was about",
+      "tag": "AI products",
+      "interviews": 5509,
+      "share_of_all": 0.0294
+    },
+    {
+      "question": "What they'd want Anthropic to do",
+      "category": "What they want from Anthropic",
+      "tag": "Speed up development and remove restrictions > Reduce censorship",
+      "interviews": 5475,
+      "share_of_all": 0.0293
+    },
+    {
+      "question": "What they'd want Anthropic to do",
+      "category": "What they want from Anthropic",
+      "tag": "Improve Claude's responses > Add image and video tools",
+      "interviews": 5314,
+      "share_of_all": 0.0284
+    },
+    {
+      "question": "The last thing they used AI for",
+      "category": "What they used AI for",
+      "tag": "Business and careers > Job hunting",
+      "interviews": 5209,
+      "share_of_all": 0.0278
+    },
+    {
+      "question": "The last thing they used AI for",
+      "category": "What they used AI for",
+      "tag": "Home and daily life > Schedules and reminders",
+      "interviews": 5207,
+      "share_of_all": 0.0278
+    },
+    {
+      "question": "Their most memorable moment with AI",
+      "category": "What the moment was about",
+      "tag": "Wellbeing and relationships > Health and fitness",
+      "interviews": 5159,
+      "share_of_all": 0.0276
+    },
+    {
+      "question": "A time AI made something better",
+      "category": "What the better time was about",
+      "tag": "Wellbeing and relationships > Personal relationships",
+      "interviews": 5125,
+      "share_of_all": 0.0274
+    },
+    {
+      "question": "What they'd want Anthropic to do",
+      "category": "What they want from Anthropic",
+      "tag": "Develop AI more safely > Protect the environment",
+      "interviews": 5070,
+      "share_of_all": 0.0271
+    },
+    {
+      "question": "A time AI made something better",
+      "category": "What the better time was about",
+      "tag": "Business and careers > Job hunting",
+      "interviews": 5050,
+      "share_of_all": 0.027
+    },
+    {
+      "question": "The last thing they used AI for",
+      "category": "What they used AI for",
+      "tag": "Learning and research > Teaching others",
+      "interviews": 5036,
+      "share_of_all": 0.0269
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What the worse time was about",
+      "tag": "Wellbeing and relationships > Personal relationships",
+      "interviews": 5033,
+      "share_of_all": 0.0269
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What the worse time was about",
+      "tag": "Learning and research > Learning about a topic",
+      "interviews": 5004,
+      "share_of_all": 0.0267
+    },
+    {
+      "question": "What they'd like AI to help change",
+      "category": "The kind of change they want",
+      "tag": "Honest, accountable power > Less concentrated power",
+      "interviews": 4999,
+      "share_of_all": 0.0267
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What the worse time was about",
+      "tag": "Software and automation > Automating computer work",
+      "interviews": 4908,
+      "share_of_all": 0.0262
+    },
+    {
+      "question": "What they won't use AI for, or are uneasy about",
+      "category": "What they hold back from AI or feel uneasy about",
+      "tag": "Letting AI decide or act alone > Jobs meant for people",
+      "interviews": 4882,
+      "share_of_all": 0.0261
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What went wrong",
+      "tag": "Harm to others > Misuse by bad actors",
+      "interviews": 4850,
+      "share_of_all": 0.0259
+    },
+    {
+      "question": "What they'd like AI to help change",
+      "category": "The kind of change they want",
+      "tag": "Less drudgery > Less need to work",
+      "interviews": 4847,
+      "share_of_all": 0.0259
+    },
+    {
+      "question": "Their most memorable moment with AI",
+      "category": "What the moment was about",
+      "tag": "Money and admin > Money and investing",
+      "interviews": 4790,
+      "share_of_all": 0.0256
+    },
+    {
+      "question": "What they'd want Anthropic to do",
+      "category": "What they want from Anthropic",
+      "tag": "Help people and society > Offer jobs or funding",
+      "interviews": 4732,
+      "share_of_all": 0.0253
+    },
+    {
+      "question": "What they'd want Anthropic to do",
+      "category": "What they want from Anthropic",
+      "tag": "Help people and society > Help society adopt AI",
+      "interviews": 4657,
+      "share_of_all": 0.0249
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What the worse time was about",
+      "tag": "Money and admin > Legal and official paperwork",
+      "interviews": 4527,
+      "share_of_all": 0.0242
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What the worse time was about",
+      "tag": "Wellbeing and relationships > Emotions and mental health",
+      "interviews": 4525,
+      "share_of_all": 0.0242
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What the worse time was about",
+      "tag": "Society and AI > Wider effects > Safety, privacy, environment",
+      "interviews": 4520,
+      "share_of_all": 0.0242
+    },
+    {
+      "question": "What they wouldn't want AI to change",
+      "category": "What they'd keep as it is",
+      "tag": "Work and the economy > Money and the economy",
+      "interviews": 4481,
+      "share_of_all": 0.024
+    },
+    {
+      "question": "A time AI made something better",
+      "category": "What the better time was about",
+      "tag": "Home and daily life > Trip planning",
+      "interviews": 4474,
+      "share_of_all": 0.0239
+    },
+    {
+      "question": "Their most memorable moment with AI",
+      "category": "What the moment was about",
+      "tag": "AI products > AI plans and usage limits",
+      "interviews": 4453,
+      "share_of_all": 0.0238
+    },
+    {
+      "question": "A time AI made something better",
+      "category": "What the better time was about",
+      "tag": "AI products > Comparing AI models",
+      "interviews": 4448,
+      "share_of_all": 0.0238
+    },
+    {
+      "question": "What they'd want Anthropic to do",
+      "category": "What they want from Anthropic",
+      "tag": "Rethink company direction > Change the overall approach",
+      "interviews": 4429,
+      "share_of_all": 0.0237
+    },
+    {
+      "question": "What they'd like AI to help change",
+      "category": "The part of life they'd like changed",
+      "tag": "Science and technology > How AI is built and behaves",
+      "interviews": 4421,
+      "share_of_all": 0.0236
+    },
+    {
+      "question": "What they'd want Anthropic to do",
+      "category": "What they want from Anthropic",
+      "tag": "Help people and society > Listen to more people",
+      "interviews": 4371,
+      "share_of_all": 0.0234
+    },
+    {
+      "question": "Their most memorable moment with AI",
+      "category": "What the moment was about",
+      "tag": "Society and AI > Jobs and workload",
+      "interviews": 4371,
+      "share_of_all": 0.0234
+    },
+    {
+      "question": "What they won't use AI for, or are uneasy about",
+      "category": "What they hold back from AI or feel uneasy about",
+      "tag": "Visual and audio media > Videos and deepfakes",
+      "interviews": 4327,
+      "share_of_all": 0.0231
+    },
+    {
+      "question": "What they'd want Anthropic to do",
+      "category": "What they want from Anthropic",
+      "tag": "Help people and society > Teach practical AI skills",
+      "interviews": 4324,
+      "share_of_all": 0.0231
+    },
+    {
+      "question": "What they won't use AI for, or are uneasy about",
+      "category": "What they hold back from AI or feel uneasy about",
+      "tag": "Tasks they do themselves > Writing code",
+      "interviews": 4315,
+      "share_of_all": 0.0231
+    },
+    {
+      "question": "What they wouldn't want AI to change",
+      "category": "Why they'd keep it",
+      "tag": "Tradition",
+      "interviews": 4312,
+      "share_of_all": 0.023
+    },
+    {
+      "question": "What they wouldn't want AI to change",
+      "category": "Why they'd keep it",
+      "tag": "Tradition > Tradition",
+      "interviews": 4312,
+      "share_of_all": 0.023
+    },
+    {
+      "question": "Their most memorable moment with AI",
+      "category": "What the moment was about",
+      "tag": "Creativity and play > Storytelling and roleplay",
+      "interviews": 4286,
+      "share_of_all": 0.0229
+    },
+    {
+      "question": "What they wouldn't want AI to change",
+      "category": "Why they'd keep it",
+      "tag": "Stability",
+      "interviews": 4277,
+      "share_of_all": 0.0229
+    },
+    {
+      "question": "What they wouldn't want AI to change",
+      "category": "Why they'd keep it",
+      "tag": "Stability > Stability",
+      "interviews": 4277,
+      "share_of_all": 0.0229
+    },
+    {
+      "question": "What they'd like AI to help change",
+      "category": "The part of life they'd like changed",
+      "tag": "Justice and safety > War and peace",
+      "interviews": 4247,
+      "share_of_all": 0.0227
+    },
+    {
+      "question": "The last thing they used AI for",
+      "category": "What they used AI for",
+      "tag": "Money and admin > Shopping decisions",
+      "interviews": 4228,
+      "share_of_all": 0.0226
+    },
+    {
+      "question": "The last thing they used AI for",
+      "category": "What they used AI for",
+      "tag": "Home and daily life > Homes and vehicles",
+      "interviews": 4120,
+      "share_of_all": 0.022
+    },
+    {
+      "question": "Their most memorable moment with AI",
+      "category": "What the moment was about",
+      "tag": "Learning and research > Teaching others",
+      "interviews": 4100,
+      "share_of_all": 0.0219
+    },
+    {
+      "question": "Their most memorable moment with AI",
+      "category": "What the moment was about",
+      "tag": "Creativity and play > Fiction and creative writing",
+      "interviews": 4078,
+      "share_of_all": 0.0218
+    },
+    {
+      "question": "What they wouldn't want AI to change",
+      "category": "What they'd keep as it is",
+      "tag": "Arts, culture and media > Culture and faith",
+      "interviews": 4051,
+      "share_of_all": 0.0217
+    },
+    {
+      "question": "What they wouldn't want AI to change",
+      "category": "What they'd keep as it is",
+      "tag": "Science and technology > Personal data",
+      "interviews": 4038,
+      "share_of_all": 0.0216
+    },
+    {
+      "question": "A time AI made something better",
+      "category": "What the better time was about",
+      "tag": "Money and admin > Shopping decisions",
+      "interviews": 4024,
+      "share_of_all": 0.0215
+    },
+    {
+      "question": "Anything else they wanted to share",
+      "category": "What they added",
+      "tag": "Harms and safeguards > Privacy and data",
+      "interviews": 4004,
+      "share_of_all": 0.0214
+    },
+    {
+      "question": "What they won't use AI for, or are uneasy about",
+      "category": "What they hold back from AI or feel uneasy about",
+      "tag": "Harmful or illicit content > Potentially illegal or unethical topics",
+      "interviews": 3998,
+      "share_of_all": 0.0214
+    },
+    {
+      "question": "What they'd like AI to help change",
+      "category": "The part of life they'd like changed",
+      "tag": "Justice and safety > Courts and legal system",
+      "interviews": 3991,
+      "share_of_all": 0.0213
+    },
+    {
+      "question": "Anything else they wanted to share",
+      "category": "What they added",
+      "tag": "Harms and safeguards > Bias and neutrality",
+      "interviews": 3934,
+      "share_of_all": 0.021
+    },
+    {
+      "question": "A time AI made something better",
+      "category": "What the better time was about",
+      "tag": "Society and AI > Wider effects",
+      "interviews": 3928,
+      "share_of_all": 0.021
+    },
+    {
+      "question": "What they wouldn't want AI to change",
+      "category": "What they'd keep as it is",
+      "tag": "Natural environment",
+      "interviews": 3918,
+      "share_of_all": 0.0209
+    },
+    {
+      "question": "What they wouldn't want AI to change",
+      "category": "What they'd keep as it is",
+      "tag": "Natural environment > Natural environment",
+      "interviews": 3918,
+      "share_of_all": 0.0209
+    },
+    {
+      "question": "What they wouldn't want AI to change",
+      "category": "Why they'd keep it",
+      "tag": "Privacy",
+      "interviews": 3909,
+      "share_of_all": 0.0209
+    },
+    {
+      "question": "What they wouldn't want AI to change",
+      "category": "Why they'd keep it",
+      "tag": "Privacy > Privacy",
+      "interviews": 3909,
+      "share_of_all": 0.0209
+    },
+    {
+      "question": "Their most memorable moment with AI",
+      "category": "What the moment was about",
+      "tag": "Business and careers > Job hunting",
+      "interviews": 3886,
+      "share_of_all": 0.0208
+    },
+    {
+      "question": "Their most memorable moment with AI",
+      "category": "What the moment was about",
+      "tag": "Home and daily life > Schedules and reminders",
+      "interviews": 3744,
+      "share_of_all": 0.02
+    },
+    {
+      "question": "A time AI made something better",
+      "category": "What the better time was about",
+      "tag": "Home and daily life > Cooking",
+      "interviews": 3735,
+      "share_of_all": 0.02
+    },
+    {
+      "question": "What they'd like AI to help change",
+      "category": "The kind of change they want",
+      "tag": "Safer, more peaceful world > Fewer crimes and accidents",
+      "interviews": 3670,
+      "share_of_all": 0.0196
+    },
+    {
+      "question": "Anything else they wanted to share",
+      "category": "What they added",
+      "tag": "Other",
+      "interviews": 3651,
+      "share_of_all": 0.0195
+    },
+    {
+      "question": "Anything else they wanted to share",
+      "category": "What they added",
+      "tag": "Other > Other",
+      "interviews": 3651,
+      "share_of_all": 0.0195
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What the worse time was about",
+      "tag": "Society and AI > Wider effects > Human connection and wellbeing",
+      "interviews": 3644,
+      "share_of_all": 0.0195
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What went wrong",
+      "tag": "Harm to others > Environmental strain",
+      "interviews": 3576,
+      "share_of_all": 0.0191
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What went wrong",
+      "tag": "Bad judgment or tone > Overcautious refusals",
+      "interviews": 3558,
+      "share_of_all": 0.019
+    },
+    {
+      "question": "What they'd like AI to help change",
+      "category": "The part of life they'd like changed",
+      "tag": "Culture and media > Media and entertainment",
+      "interviews": 3529,
+      "share_of_all": 0.0189
+    },
+    {
+      "question": "What they won't use AI for, or are uneasy about",
+      "category": "What they hold back from AI or feel uneasy about",
+      "tag": "Personal and inner life > Religion and philosophy",
+      "interviews": 3385,
+      "share_of_all": 0.0181
+    },
+    {
+      "question": "What they'd like AI to help change",
+      "category": "The kind of change they want",
+      "tag": "Fairer opportunity > More ways to earn income",
+      "interviews": 3376,
+      "share_of_all": 0.018
+    },
+    {
+      "question": "Their most memorable moment with AI",
+      "category": "What the moment was about",
+      "tag": "Wellbeing and relationships > Personal relationships",
+      "interviews": 3317,
+      "share_of_all": 0.0177
+    },
+    {
+      "question": "What they'd want Anthropic to do",
+      "category": "What they want from Anthropic",
+      "tag": "Improve Claude's responses > Make Claude warmer",
+      "interviews": 3313,
+      "share_of_all": 0.0177
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What the worse time was about",
+      "tag": "Wellbeing and relationships > Health and fitness",
+      "interviews": 3312,
+      "share_of_all": 0.0177
+    },
+    {
+      "question": "The last thing they used AI for",
+      "category": "What they used AI for",
+      "tag": "Creativity and play > Fiction and creative writing",
+      "interviews": 3297,
+      "share_of_all": 0.0176
+    },
+    {
+      "question": "The last thing they used AI for",
+      "category": "What they used AI for",
+      "tag": "Wellbeing and relationships > Emotions and mental health",
+      "interviews": 3293,
+      "share_of_all": 0.0176
+    },
+    {
+      "question": "What they'd want Anthropic to do",
+      "category": "What they want from Anthropic",
+      "tag": "Speed up development and remove restrictions > Stop the doom hype",
+      "interviews": 3291,
+      "share_of_all": 0.0176
+    },
+    {
+      "question": "What they'd like AI to help change",
+      "category": "The part of life they'd like changed",
+      "tag": "Justice and safety > Crime and public safety",
+      "interviews": 3239,
+      "share_of_all": 0.0173
+    },
+    {
+      "question": "What they wouldn't want AI to change",
+      "category": "What they'd keep as it is",
+      "tag": "Arts, culture and media > Leisure and hobbies",
+      "interviews": 3226,
+      "share_of_all": 0.0172
+    },
+    {
+      "question": "The last thing they used AI for",
+      "category": "What they used AI for",
+      "tag": "AI products",
+      "interviews": 3159,
+      "share_of_all": 0.0169
+    },
+    {
+      "question": "What they'd want Anthropic to do",
+      "category": "What they want from Anthropic",
+      "tag": "Develop AI more safely > Protect human creators",
+      "interviews": 3114,
+      "share_of_all": 0.0166
+    },
+    {
+      "question": "What they'd like AI to help change",
+      "category": "The part of life they'd like changed",
+      "tag": "Justice and safety > Discrimination and exclusion",
+      "interviews": 3111,
+      "share_of_all": 0.0166
+    },
+    {
+      "question": "What they'd like AI to help change",
+      "category": "The kind of change they want",
+      "tag": "Safer, more peaceful world > Fewer wars",
+      "interviews": 3045,
+      "share_of_all": 0.0163
+    },
+    {
+      "question": "Their most memorable moment with AI",
+      "category": "What the moment was about",
+      "tag": "Home and daily life > Homes and vehicles",
+      "interviews": 3026,
+      "share_of_all": 0.0162
+    },
+    {
+      "question": "What they'd like AI to help change",
+      "category": "The part of life they'd like changed",
+      "tag": "Science and technology > Personal data privacy",
+      "interviews": 3023,
+      "share_of_all": 0.0162
+    },
+    {
+      "question": "Anything else they wanted to share",
+      "category": "What they added",
+      "tag": "Health and wellbeing > Health and medicine",
+      "interviews": 2863,
+      "share_of_all": 0.0153
+    },
+    {
+      "question": "What they'd like AI to help change",
+      "category": "The part of life they'd like changed",
+      "tag": "Climate and infrastructure > Transport and infrastructure",
+      "interviews": 2829,
+      "share_of_all": 0.0151
+    },
+    {
+      "question": "What they'd like AI to help change",
+      "category": "The kind of change they want",
+      "tag": "Safer, more peaceful world > Better mutual understanding",
+      "interviews": 2792,
+      "share_of_all": 0.0149
+    },
+    {
+      "question": "What they won't use AI for, or are uneasy about",
+      "category": "What they hold back from AI or feel uneasy about",
+      "tag": "Visual and audio media > Music and sound",
+      "interviews": 2779,
+      "share_of_all": 0.0149
+    },
+    {
+      "question": "The last thing they used AI for",
+      "category": "What they used AI for",
+      "tag": "Learning and research > Learning to use AI",
+      "interviews": 2776,
+      "share_of_all": 0.0148
+    },
+    {
+      "question": "A time AI made something better",
+      "category": "What the better time was about",
+      "tag": "Creativity and play > Fiction and creative writing",
+      "interviews": 2763,
+      "share_of_all": 0.0148
+    },
+    {
+      "question": "The last thing they used AI for",
+      "category": "What they used AI for",
+      "tag": "Home and daily life > Trip planning",
+      "interviews": 2635,
+      "share_of_all": 0.0141
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What the worse time was about",
+      "tag": "Learning and research > Teaching others",
+      "interviews": 2527,
+      "share_of_all": 0.0135
+    },
+    {
+      "question": "What they won't use AI for, or are uneasy about",
+      "category": "What they hold back from AI or feel uneasy about",
+      "tag": "Personal and inner life > Leisure and casual chat",
+      "interviews": 2508,
+      "share_of_all": 0.0134
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What the worse time was about",
+      "tag": "Money and admin > Money and investing",
+      "interviews": 2460,
+      "share_of_all": 0.0131
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What the worse time was about",
+      "tag": "Home and daily life > Making decisions",
+      "interviews": 2439,
+      "share_of_all": 0.013
+    },
+    {
+      "question": "The last thing they used AI for",
+      "category": "What they used AI for",
+      "tag": "Creativity and play > Storytelling and roleplay",
+      "interviews": 2428,
+      "share_of_all": 0.013
+    },
+    {
+      "question": "Anything else they wanted to share",
+      "category": "What they added",
+      "tag": "Work and livelihoods > Creative work and artists",
+      "interviews": 2345,
+      "share_of_all": 0.0125
+    },
+    {
+      "question": "The last thing they used AI for",
+      "category": "What they used AI for",
+      "tag": "AI products > Comparing AI models",
+      "interviews": 2258,
+      "share_of_all": 0.0121
+    },
+    {
+      "question": "What they'd want Anthropic to do",
+      "category": "What they want from Anthropic",
+      "tag": "Develop AI more safely > Care for AI welfare",
+      "interviews": 2253,
+      "share_of_all": 0.012
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What the worse time was about",
+      "tag": "Society and AI > AI minds and consciousness",
+      "interviews": 2238,
+      "share_of_all": 0.012
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What the worse time was about",
+      "tag": "Home and daily life > Homes and vehicles",
+      "interviews": 2223,
+      "share_of_all": 0.0119
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What the worse time was about",
+      "tag": "Society and AI > Wider effects > Not further split",
+      "interviews": 2222,
+      "share_of_all": 0.0119
+    },
+    {
+      "question": "What they won't use AI for, or are uneasy about",
+      "category": "What they hold back from AI or feel uneasy about",
+      "tag": "Facts and figures > Numbers and spreadsheets",
+      "interviews": 2202,
+      "share_of_all": 0.0118
+    },
+    {
+      "question": "What they'd like AI to help change",
+      "category": "The kind of change they want",
+      "tag": "Honest, accountable power > Stronger privacy",
+      "interviews": 2178,
+      "share_of_all": 0.0116
+    },
+    {
+      "question": "What they won't use AI for, or are uneasy about",
+      "category": "What they hold back from AI or feel uneasy about",
+      "tag": "Harmful or illicit content > Sexual or violent topics",
+      "interviews": 2107,
+      "share_of_all": 0.0113
+    },
+    {
+      "question": "What they won't use AI for, or are uneasy about",
+      "category": "What they hold back from AI or feel uneasy about",
+      "tag": "Facts and figures > History and politics",
+      "interviews": 2095,
+      "share_of_all": 0.0112
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What the worse time was about",
+      "tag": "Business and careers > Job hunting",
+      "interviews": 2094,
+      "share_of_all": 0.0112
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What the worse time was about",
+      "tag": "Money and admin > Shopping decisions",
+      "interviews": 2074,
+      "share_of_all": 0.0111
+    },
+    {
+      "question": "What they'd want Anthropic to do",
+      "category": "What they want from Anthropic",
+      "tag": "Rethink company direction > Stay out of politics",
+      "interviews": 2040,
+      "share_of_all": 0.0109
+    },
+    {
+      "question": "A time AI made something better",
+      "category": "What the better time was about",
+      "tag": "Society and AI > AI minds and consciousness",
+      "interviews": 1967,
+      "share_of_all": 0.0105
+    },
+    {
+      "question": "The last thing they used AI for",
+      "category": "What they used AI for",
+      "tag": "Society and AI",
+      "interviews": 1920,
+      "share_of_all": 0.0103
+    },
+    {
+      "question": "What they won't use AI for, or are uneasy about",
+      "category": "What they hold back from AI or feel uneasy about",
+      "tag": "Health, money and legal questions > Legal questions",
+      "interviews": 1887,
+      "share_of_all": 0.0101
+    },
+    {
+      "question": "The last thing they used AI for",
+      "category": "What they used AI for",
+      "tag": "Home and daily life > Cooking",
+      "interviews": 1876,
+      "share_of_all": 0.01
+    },
+    {
+      "question": "What they'd like AI to help change",
+      "category": "The part of life they'd like changed",
+      "tag": "Culture and media > Creative arts",
+      "interviews": 1856,
+      "share_of_all": 0.0099
+    },
+    {
+      "question": "Anything else they wanted to share",
+      "category": "What they added",
+      "tag": "AI's nature and meaning > Religion and faith",
+      "interviews": 1810,
+      "share_of_all": 0.0097
+    },
+    {
+      "question": "A time AI made something better",
+      "category": "What the better time was about",
+      "tag": "Creativity and play > Storytelling and roleplay",
+      "interviews": 1729,
+      "share_of_all": 0.0092
+    },
+    {
+      "question": "Their most memorable moment with AI",
+      "category": "What the moment was about",
+      "tag": "Home and daily life > Trip planning",
+      "interviews": 1635,
+      "share_of_all": 0.0087
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What the worse time was about",
+      "tag": "Home and daily life > Trip planning",
+      "interviews": 1628,
+      "share_of_all": 0.0087
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What the worse time was about",
+      "tag": "Creativity and play > Fiction and creative writing",
+      "interviews": 1610,
+      "share_of_all": 0.0086
+    },
+    {
+      "question": "The last thing they used AI for",
+      "category": "What they used AI for",
+      "tag": "Creativity and play > Video games",
+      "interviews": 1521,
+      "share_of_all": 0.0081
+    },
+    {
+      "question": "Anything else they wanted to share",
+      "category": "What they added",
+      "tag": "Business and governance > Hearing from users",
+      "interviews": 1502,
+      "share_of_all": 0.008
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What went wrong",
+      "tag": "Harm to others > Privacy concerns",
+      "interviews": 1467,
+      "share_of_all": 0.0078
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What went wrong",
+      "tag": "Bad judgment or tone > Harsh or hurtful replies",
+      "interviews": 1445,
+      "share_of_all": 0.0077
+    },
+    {
+      "question": "What they won't use AI for, or are uneasy about",
+      "category": "What they hold back from AI or feel uneasy about",
+      "tag": "Tasks they do themselves > Travel and daily plans",
+      "interviews": 1390,
+      "share_of_all": 0.0074
+    },
+    {
+      "question": "Their most memorable moment with AI",
+      "category": "What the moment was about",
+      "tag": "Money and admin > Shopping decisions",
+      "interviews": 1364,
+      "share_of_all": 0.0073
+    },
+    {
+      "question": "A time AI made something better",
+      "category": "What the better time was about",
+      "tag": "AI products > AI plans and usage limits",
+      "interviews": 1336,
+      "share_of_all": 0.0071
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What the worse time was about",
+      "tag": "Society and AI > Wider effects > Work and business",
+      "interviews": 1312,
+      "share_of_all": 0.007
+    },
+    {
+      "question": "What they'd like AI to help change",
+      "category": "The part of life they'd like changed",
+      "tag": "Culture and media > Language barriers",
+      "interviews": 1283,
+      "share_of_all": 0.0069
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What the worse time was about",
+      "tag": "Society and AI > Wider effects > Value of creative work",
+      "interviews": 1202,
+      "share_of_all": 0.0064
+    },
+    {
+      "question": "Their most memorable moment with AI",
+      "category": "What the moment was about",
+      "tag": "Creativity and play > Video games",
+      "interviews": 1164,
+      "share_of_all": 0.0062
+    },
+    {
+      "question": "The last thing they used AI for",
+      "category": "What they used AI for",
+      "tag": "Wellbeing and relationships > Personal relationships",
+      "interviews": 1121,
+      "share_of_all": 0.006
+    },
+    {
+      "question": "The last thing they used AI for",
+      "category": "What they used AI for",
+      "tag": "AI products > AI plans and usage limits",
+      "interviews": 1107,
+      "share_of_all": 0.0059
+    },
+    {
+      "question": "A time AI made something better",
+      "category": "What the better time was about",
+      "tag": "Creativity and play > Video games",
+      "interviews": 1103,
+      "share_of_all": 0.0059
+    },
+    {
+      "question": "Anything else they wanted to share",
+      "category": "What they added",
+      "tag": "Work and livelihoods > Working at Anthropic",
+      "interviews": 1071,
+      "share_of_all": 0.0057
+    },
+    {
+      "question": "The last thing they used AI for",
+      "category": "What they used AI for",
+      "tag": "Society and AI > AI minds and consciousness",
+      "interviews": 1002,
+      "share_of_all": 0.0054
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What went wrong",
+      "tag": "Lost time and access > No way to reach a human",
+      "interviews": 965,
+      "share_of_all": 0.0052
+    },
+    {
+      "question": "What they'd want Anthropic to do",
+      "category": "What they want from Anthropic",
+      "tag": "Help people and society > Other teaching requests",
+      "interviews": 954,
+      "share_of_all": 0.0051
+    },
+    {
+      "question": "What they won't use AI for, or are uneasy about",
+      "category": "What they hold back from AI or feel uneasy about",
+      "tag": "Tasks they do themselves > Hands-on how-to instructions",
+      "interviews": 916,
+      "share_of_all": 0.0049
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What the worse time was about",
+      "tag": "Creativity and play > Storytelling and roleplay",
+      "interviews": 882,
+      "share_of_all": 0.0047
+    },
+    {
+      "question": "Their most memorable moment with AI",
+      "category": "What the moment was about",
+      "tag": "Home and daily life > Cooking",
+      "interviews": 837,
+      "share_of_all": 0.0045
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What the worse time was about",
+      "tag": "Home and daily life > Schedules and reminders",
+      "interviews": 820,
+      "share_of_all": 0.0044
+    },
+    {
+      "question": "The last thing they used AI for",
+      "category": "What they used AI for",
+      "tag": "Society and AI > Wider effects",
+      "interviews": 802,
+      "share_of_all": 0.0043
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What the worse time was about",
+      "tag": "Creativity and play > Video games",
+      "interviews": 690,
+      "share_of_all": 0.0037
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What the worse time was about",
+      "tag": "Home and daily life > Cooking",
+      "interviews": 663,
+      "share_of_all": 0.0035
+    },
+    {
+      "question": "A time AI made something worse",
+      "category": "What the worse time was about",
+      "tag": "Society and AI > Wider effects > Everyday life",
+      "interviews": 431,
+      "share_of_all": 0.0023
+    },
+    {
+      "question": "What they'd want Anthropic to do",
+      "category": "What they want from Anthropic",
+      "tag": "Improve Claude's responses > Offer human customer service",
+      "interviews": 400,
+      "share_of_all": 0.0021
+    },
+    {
+      "question": "The last thing they used AI for",
+      "category": "What they used AI for",
+      "tag": "Society and AI > Jobs and workload",
+      "interviews": 224,
+      "share_of_all": 0.0012
+    }
+  ]
+}
